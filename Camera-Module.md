@@ -715,9 +715,9 @@ drone.land_wait()
 
 ## See Also
 
-- [Drone Module](Drone-Module.md) - Flight control integration
-- [Computer Vision Guide](Computer-Vision.md) - Advanced CV techniques
-- [Task Framework](Task-Framework.md) - Mission integration
-- [Examples and Tutorials](Examples-and-Tutorials.md) - More examples
+- [Drone Module](Drone-Module) - Flight control integration
+- [Computer Vision Guide](Computer-Vision) - Advanced CV techniques
+- [Task Framework](Task-Framework) - Mission integration
+- [Examples and Tutorials](Examples-and-Tutorials) - More examples
 
-[← Back to Home](Home.md) | [Next: Servo Module →](Servo-Module.md)
+[← Back to Home](Home) | [Next: Servo Module →](Servo-Module)

@@ -627,9 +627,5 @@ print("Wave complete")
 
 ## See Also
 
-- [Drone Module](Drone-Module.md) - Integrate with flight control
-- [Task Framework](Task-Framework.md) - Use servos in missions
-- [Camera Module](Camera-Module.md) - Gimbal for camera pointing
-- [Examples and Tutorials](Examples-and-Tutorials.md) - More practical applications
 
-[← Back to Home](Home.md) | [Next: Task Framework →](Task-Framework.md)
+[← Back to Home](Home) | [Next: Task Framework →](Task-Framework)

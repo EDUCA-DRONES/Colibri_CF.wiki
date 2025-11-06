@@ -613,9 +613,9 @@ task.run()
 
 ## See Also
 
-- [Drone Module](Drone-Module.md) - Flight control reference
-- [Camera Module](Camera-Module.md) - Image capture reference
-- [Task Framework](Task-Framework.md) - Mission structure
-- [Computer Vision](Computer-Vision.md) - CV capabilities
+- [Drone Module](Drone-Module) - Flight control reference
+- [Camera Module](Camera-Module) - Image capture reference
+- [Task Framework](Task-Framework) - Mission structure
+- [Computer Vision](Computer-Vision) - CV capabilities
 
-[← Back to Home](Home.md) | [Next: API Reference →](API-Reference.md)
+[← Back to Home](Home) | [Next: API Reference →](API-Reference)

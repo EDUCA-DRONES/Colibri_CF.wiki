@@ -715,9 +715,5 @@ task.run()
 
 ## See Also
 
-- [Drone Module](Drone-Module.md) - Core flight operations
-- [Camera Module](Camera-Module.md) - Vision integration
-- [Servo Module](Servo-Module.md) - Hardware control
-- [Examples and Tutorials](Examples-and-Tutorials.md) - More mission examples
 
-[← Back to Home](Home.md) | [Next: Computer Vision →](Computer-Vision.md)
+[← Back to Home](Home) | [Next: Computer Vision →](Computer-Vision)

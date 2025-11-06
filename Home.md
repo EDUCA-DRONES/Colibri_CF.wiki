@@ -16,23 +16,23 @@ Colibri Code Functions is a Python library that simplifies drone programming by 
 ## 🚀 Quick Links
 
 ### Getting Started
-- **[Getting Started Guide](Getting-Started.md)** - Installation, setup, and your first flight
-- **[Examples and Tutorials](Examples-and-Tutorials.md)** - Practical code examples and use cases
-- **[API Reference](API-Reference.md)** - Complete method signatures and parameters
+- **[Getting Started Guide](Getting-Started)** - Installation, setup, and your first flight
+- **[Examples and Tutorials](Examples-and-Tutorials)** - Practical code examples and use cases
+- **[API Reference](API-Reference)** - Complete method signatures and parameters
 
 ### Core Modules
-- **[Drone Module](Drone-Module.md)** - Flight control, navigation, and telemetry
-- **[Camera Module](Camera-Module.md)** - Image capture and processing
-- **[Servo Module](Servo-Module.md)** - Hardware control for servos
-- **[Task Framework](Task-Framework.md)** - Mission planning and execution
+- **[Drone Module](Drone-Module)** - Flight control, navigation, and telemetry
+- **[Camera Module](Camera-Module)** - Image capture and processing
+- **[Servo Module](Servo-Module)** - Hardware control for servos
+- **[Task Framework](Task-Framework)** - Mission planning and execution
 
 ### Advanced Topics
-- **[Computer Vision Guide](Computer-Vision.md)** - Face detection, QR codes, and object tracking
-- **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
-- **[FAQ](FAQ.md)** - Frequently asked questions
+- **[Computer Vision Guide](Computer-Vision)** - Face detection, QR codes, and object tracking
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[FAQ](FAQ)** - Frequently asked questions
 
 ### Development
-- **[Contributing Guide](Contributing.md)** - How to contribute to the project
+-- **[Contributing Guide](Contributing)** - How to contribute to the project
 
 ## 🎯 Quick Start Example
 
@@ -70,19 +70,19 @@ pip3 install -e .
 ## 🎓 Learning Path
 
 ### For Beginners
-1. Start with the [Getting Started Guide](Getting-Started.md)
-2. Read the [Drone Module](Drone-Module.md) documentation
-3. Try the basic [Examples and Tutorials](Examples-and-Tutorials.md)
+1. Start with the [Getting Started Guide](Getting-Started)
+2. Read the [Drone Module](Drone-Module) documentation
+3. Try the basic [Examples and Tutorials](Examples-and-Tutorials)
 
 ### For Intermediate Users
-1. Explore the [Task Framework](Task-Framework.md)
-2. Learn about [Camera Module](Camera-Module.md) capabilities
-3. Study [Computer Vision Guide](Computer-Vision.md) for AI features
+1. Explore the [Task Framework](Task-Framework)
+2. Learn about [Camera Module](Camera-Module) capabilities
+3. Study [Computer Vision Guide](Computer-Vision) for AI features
 
 ### For Advanced Users
-1. Review the complete [API Reference](API-Reference.md)
-2. Understand [Servo Module](Servo-Module.md) for custom hardware
-3. Contribute via the [Contributing Guide](Contributing.md)
+1. Review the complete [API Reference](API-Reference)
+2. Understand [Servo Module](Servo-Module) for custom hardware
+3. Contribute via the [Contributing Guide](Contributing)
 
 ## 🛠️ System Requirements
 
@@ -133,5 +133,5 @@ Always follow drone safety guidelines:
 **Version:** 1.1.4  
 **Last Updated:** 2025
 
-[Start Learning →](Getting-Started.md)
+[Start Learning →](Getting-Started)
 

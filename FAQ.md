@@ -319,7 +319,7 @@ Common reasons:
 3. Safety switch not disabled
 4. Sensors failing pre-arm checks
 
-See [Troubleshooting Guide](Troubleshooting.md) for solutions.
+See [Troubleshooting Guide](Troubleshooting) for solutions.
 
 ### The drone drifts when hovering. Why?
 
@@ -350,7 +350,7 @@ Possible causes:
 
 ### Can I contribute to the project?
 
-Yes! See [Contributing Guide](Contributing.md).
+Yes! See [Contributing Guide](Contributing).
 
 We welcome:
 - Bug fixes
@@ -394,4 +394,4 @@ See [LICENSE](https://github.com/EDUCA-DRONES/Colibri_CF/blob/main/LICENSE) for 
 - **Issues**: https://github.com/EDUCA-DRONES/Colibri_CF/issues
 - **Clover Community**: https://clover.coex.tech/en/
 
-[← Back to Home](Home.md) | [Next: Contributing →](Contributing.md)
+[← Back to Home](Home) | [Next: Contributing →](Contributing)

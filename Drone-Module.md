@@ -701,9 +701,5 @@ drone.land_wait()
 
 ## See Also
 
-- [Task Framework](Task-Framework.md) - Mission planning with error handling
-- [Camera Module](Camera-Module.md) - Computer vision integration
-- [Examples and Tutorials](Examples-and-Tutorials.md) - More practical examples
-- [API Reference](API-Reference.md) - Complete API documentation
 
-[← Back to Home](Home.md) | [Next: Camera Module →](Camera-Module.md)
+[← Back to Home](Home) | [Next: Camera Module →](Camera-Module)

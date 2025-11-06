@@ -380,10 +380,10 @@ vcgencmd get_camera
 
 Now that you have your first flight working, explore:
 
-1. **[Drone Module](Drone-Module.md)** - Learn advanced flight control
-2. **[Task Framework](Task-Framework.md)** - Create complex missions
-3. **[Camera Module](Camera-Module.md)** - Add computer vision
-4. **[Examples and Tutorials](Examples-and-Tutorials.md)** - More practical examples
+1. **[Drone Module](Drone-Module)** - Learn advanced flight control
+2. **[Task Framework](Task-Framework)** - Create complex missions
+3. **[Camera Module](Camera-Module)** - Add computer vision
+4. **[Examples and Tutorials](Examples-and-Tutorials)** - More practical examples
 
 ## Additional Resources
 
@@ -396,8 +396,8 @@ Now that you have your first flight working, explore:
 
 If you encounter issues:
 
-1. Check the [Troubleshooting Guide](Troubleshooting.md)
-2. Review the [FAQ](FAQ.md)
+1. Check the [Troubleshooting Guide](Troubleshooting)
+2. Review the [FAQ](FAQ)
 3. Search [GitHub Issues](https://github.com/EDUCA-DRONES/Colibri_CF/issues)
 4. Open a new issue with detailed information
 
@@ -405,4 +405,4 @@ If you encounter issues:
 
 **Happy Flying! 🚁**
 
-[← Back to Home](Home.md) | [Next: Drone Module →](Drone-Module.md)
+[← Back to Home](Home) | [Next: Drone Module →](Drone-Module)

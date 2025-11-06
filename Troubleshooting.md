@@ -615,4 +615,4 @@ cat ~/.ros/log/latest/*.log
 
 ---
 
-[← Back to Home](Home.md) | [Next: FAQ →](FAQ.md)
+[← Back to Home](Home) | [Next: FAQ →](FAQ)

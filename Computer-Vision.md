@@ -693,8 +693,5 @@ task.run()
 
 ## See Also
 
-- [Camera Module](Camera-Module.md) - Basic camera operations
-- [Drone Module](Drone-Module.md) - Flight control integration
-- [Examples and Tutorials](Examples-and-Tutorials.md) - More CV examples
 
-[← Back to Home](Home.md) | [Next: Examples →](Examples-and-Tutorials.md)
+[← Back to Home](Home) | [Next: Examples →](Examples-and-Tutorials)

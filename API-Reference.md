@@ -503,9 +503,9 @@ Image = np.ndarray                       # OpenCV image
 
 ## See Also
 
-- [Drone Module](Drone-Module.md) - Detailed drone documentation
-- [Camera Module](Camera-Module.md) - Camera usage guide
-- [Servo Module](Servo-Module.md) - Servo control guide
-- [Task Framework](Task-Framework.md) - Task creation guide
+- [Drone Module](Drone-Module) - Detailed drone documentation
+- [Camera Module](Camera-Module) - Camera usage guide
+- [Servo Module](Servo-Module) - Servo control guide
+- [Task Framework](Task-Framework) - Task creation guide
 
-[← Back to Home](Home.md)
+[← Back to Home](Home)
