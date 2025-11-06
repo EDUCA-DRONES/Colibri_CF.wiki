@@ -1,4 +1,4 @@
-```markdown
+
 # Guia de Introdução ao Colibri Code Functions
 
 Este guia vai te ajudar a instalar, configurar e executar sua primeira missão com um drone Colibri usando o Colibri Code Functions.
@@ -264,17 +264,6 @@ Se encontrar problemas:
 
 **Boa voo! 🚁**
 
-[← Voltar para Home](Home) | [Próximo: Drone Module →](Drone-Module)
+[← Voltar para Inicio](Inicio) | [Próximo: Modulo Drone →](Modulo-Drone)
 
-```
-# Primeiros Passos com Colibri Code Functions (pt-BR)
-
-Guia passo a passo para instalar, configurar e executar sua primeira missão com Colibri.
-
-> Tradução inicial automática — revise antes de publicar.
-
-## Requisitos
-
-- Raspberry Pi, Python 3.7+, ROS (Melodic/Noetic), Clover framework.
-
-Para a documentação completa (em inglês), veja: [Getting-Started](../Getting-Started)
+Para a documentação completa (em inglês), veja: [Getting-Started](Getting-Started)

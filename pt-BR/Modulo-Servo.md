@@ -1,4 +1,3 @@
-````markdown
 # Módulo Servo
 
 O módulo **Servo** fornece controle preciso de servos conectados aos pinos GPIO, usado para gimbals, mecanismos de liberação de carga e outros sistemas.
@@ -63,11 +62,6 @@ Define um pulse width customizado em microsegundos.
 
 Exemplos de gimbal dual-axis, liberação de carga e varredura estão preservados no original e foram traduzidos para pt-BR mantendo chamadas de API.
 
-[← Voltar para Home](Home) | [Next: Task Framework →](Task-Framework)
+[← Voltar para Inicio](Inicio) | [Next: Framework de Tarefas →](Framework-Task)
 
-````
-# Módulo Servo (pt-BR)
-
-Controles de servo e integração com hardware — tradução rascunho.
-
-Ver versão original: [Servo Module (EN)](../Servo-Module)
+Ver versão original: [Servo Module (EN)](Servo-Module)

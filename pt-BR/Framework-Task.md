@@ -1,4 +1,4 @@
-````markdown
+
 # Framework de Tarefas
 
 O **Framework de Tarefas** fornece uma abordagem estruturada para criar missões autônomas de drone com tratamento de erros embutido, gerenciamento de recursos e pouso automático em caso de falhas.
@@ -296,11 +296,7 @@ Inclui missões como `DeliveryMission` e `MultiStageMission` — veja os exemplo
 
 ## Ver Também
 
-[← Voltar para Home](Home) | [Próximo: Computer Vision →](Computer-Vision)
+[← Voltar para Inicio](Inicio) | [Próximo: Visao Computacional →](Visao-Computacional)
 
-````
-# Framework de Tarefas (pt-BR)
 
-Estrutura para criação de missões autônomas — tradução inicial.
-
-Ver original em inglês: [Task Framework (EN)](../Task-Framework)
+Ver original em inglês: [Task Framework (EN)](Task-Framework)

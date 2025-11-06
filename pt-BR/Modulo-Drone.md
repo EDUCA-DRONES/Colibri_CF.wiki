@@ -1,4 +1,3 @@
-````markdown
 # Módulo Drone
 
 O módulo **Drone** é o componente central do Colibri CF, oferecendo controle de voo, navegação e telemetria para operações autônomas.
@@ -83,13 +82,6 @@ As classes `Waypoint` e `GlobalWaypoint` permitem planejar missões locais e em 
 
 Vários exemplos práticos (voo básico, quadrado, orbit, missão com GPS) foram traduzidos e preservados nos arquivos de exemplo.
 
-[← Voltar para Home](Home) | [Next: Camera Module →](Camera-Module)
+[← Voltar para Inicio](Inicio) | [Next: Modulo de Camera →](Modulo-Camera)
 
-````
-# Módulo Drone (pt-BR)
-
-Documentação do módulo de voo (tradução inicial).
-
-> Revisão necessária: tradução automática.
-
-Versão original: [Drone Module (EN)](../Drone-Module)
+Versão original: [Drone Module (EN)](Drone-Module)

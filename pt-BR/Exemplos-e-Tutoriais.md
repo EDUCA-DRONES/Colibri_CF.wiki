@@ -1,4 +1,3 @@
-```markdown
 # Exemplos e Tutoriais
 
 Exemplos práticos e tutoriais passo a passo para aplicações comuns com drones Colibri.
@@ -500,7 +499,7 @@ task.run()
 
 [← Voltar para Home](Home) | [Próximo: API Reference →](API-Reference)
 
-```
+
 # Exemplos e Tutoriais (pt-BR)
 
 Coleção de exemplos práticos e tutoriais passo a passo para aplicações comuns com drones Colibri.

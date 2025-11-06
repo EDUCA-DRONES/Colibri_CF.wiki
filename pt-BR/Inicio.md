@@ -1,4 +1,4 @@
-```markdown
+
 # Colibri Code Functions — Wiki (pt-BR)
 
 Bem-vindo à documentação do **Colibri Code Functions** em Português (Brasil)! Este repositório contém guias, exemplos e referência da API para programar e controlar drones Colibri usando o framework Clover.
@@ -130,28 +130,12 @@ Sempre siga boas práticas de segurança ao operar drones:
 
 ---
 
-**Desenvolvido por:** Educa Drones Team
-**Versão:** 1.1.4
-**Última atualização:** 2025
+**Desenvolvido por:** Educa Drones Team 
 
-[Começar a aprender →](Getting-Started)
+**Versão:** 1.1.4 
 
-```# Colibri Code Functions — Início (pt-BR)
+**Última atualização:** 2025 
 
-Bem-vindo à documentação do **Colibri Code Functions** (versão em Português — Brasil).
+[Começar a aprender →](Primeiros-Passos)
 
-Esta é uma tradução inicial da documentação; revise o conteúdo para garantir precisão técnica.
-
-## Sobre
-
-O Colibri Code Functions é uma biblioteca Python que simplifica a programação de drones, fornecendo uma interface intuitiva para operações autônomas. Baseada no framework Clover, abstrai serviços ROS complexos em métodos Python fáceis de usar.
-
-## Links rápidos
-
-- [Guia de Introdução](Getting-Started)
-- [Exemplos e Tutoriais](Examples-and-Tutorials)
-- [Referência da API](API-Reference)
-
----
-
-Nota: esta tradução é um rascunho automático. Verifique termos técnicos e exemplos de código.
+Ver original em inglês: [Getting Started (EN)](Getting-Started)

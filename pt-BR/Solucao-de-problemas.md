@@ -1,4 +1,3 @@
-````markdown
 # Guia de Solução de Problemas
 
 Problemas comuns e soluções para Colibri Code Functions.
@@ -58,11 +57,6 @@ Verifique rede, `ROS_MASTER_URI`, tópicos ROS e serviços do Clover. Reinicie s
 
 Consulte GitHub Issues, logs (journalctl e logs ROS) e a documentação do Clover.
 
-[← Voltar para Home](Home) | [Next: FAQ →](FAQ)
+[← Voltar para Inicio](Inicio) | [Next: FAQ-ptbr →](FAQ-ptbr)
 
-````
-# Solução de Problemas (pt-BR)
-
-Guia com soluções para problemas comuns — tradução inicial.
-
-Ver versão original: [Troubleshooting (EN)](../Troubleshooting)
+Ver versão original: [Troubleshooting (EN)](Troubleshooting)

@@ -1,4 +1,3 @@
-````markdown
 # Módulo Câmera
 
 O módulo **Camera** fornece captura de imagem e funcionalidades de visão computacional para drones Colibri. Integra-se com OpenCV para processamento em tempo real.
@@ -145,9 +144,8 @@ Exemplos de conversão para escala de cinza, detecção de bordas, tracking e ou
 
 Inclui missões de fotografia aérea, busca por QR codes e pouso baseado em visão — os exemplos originais foram preservados e mantêm todas as chamadas de API e estruturas de código.
 
-[← Voltar para Home](Home) | [Próximo: Servo Module →](Servo-Module)
+[← Voltar para Inicio](Inicio) | [Próximo: Servo Module →](Servo-Module)
 
-````
 # Módulo Câmera (pt-BR)
 
 Recursos de captura de imagem e visão computacional — tradução inicial.

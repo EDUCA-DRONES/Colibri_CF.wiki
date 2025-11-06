@@ -1,4 +1,4 @@
-````markdown
+
 # Perguntas Frequentes (FAQ)
 
 Perguntas comuns sobre Colibri Code Functions.
@@ -80,15 +80,10 @@ Depende do país e do uso (comercial vs recreativo). Verifique regulamentação 
 
 ### Quero contribuir
 
-Leia o guia em [Contributing](Contributing). Relate bugs no GitHub com logs e passos para reproduzir.
+Leia o guia em [Contribuindo](Contribuindo). Relate bugs no GitHub com logs e passos para reproduzir.
 
 ---
 
-[← Voltar para Home](Home) | [Next: Contributing →](Contributing)
+[← Voltar para Home](Inicio) | [Proximo: Contribuindo →](Contribuindo)
 
-````
-# Perguntas Frequentes (FAQ) (pt-BR)
-
-Perguntas comuns sobre Colibri Code Functions — rascunho de tradução.
-
-Ver versão original: [FAQ (EN)](../FAQ)
+Ver versão original: [FAQ (EN)](FAQ)

@@ -1,4 +1,3 @@
-````markdown
 # Guia de Visão Computacional
 
 Capacidades avançadas de visão computacional para drones Colibri — detecção de faces, seguimento de pessoas, leitura de QR codes e pipelines personalizados.
@@ -81,11 +80,6 @@ Casos de uso: pouso baseado em visão, inspeção orbital, busca e resgate. A in
 
 Exemplos práticos (buscar pessoas, pouso por marcador visual, missão de busca e resgate) permanecem disponíveis no guia original e foram traduzidos mantendo toda a lógica de processamento e chamadas de API.
 
-[← Voltar para Home](Home) | [Next: Examples →](Examples-and-Tutorials)
+[← Voltar para Inicio](Inicio) | [Next: Examplos e Tutoriais →](Exemplos-e-Tutoriais)
 
-````
-# Visão Computacional (pt-BR)
-
-Guia sobre detecção de faces, QR codes e rastreamento — versão traduzida (rascunho).
-
-Ver original: [Computer Vision (EN)](../Computer-Vision)
+Ver original: [Computer Vision (EN)](Computer-Vision)

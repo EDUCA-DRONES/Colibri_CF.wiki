@@ -1,4 +1,3 @@
-```markdown
 # Contribuindo para o Colibri Code Functions (pt-BR)
 
 Obrigado pelo interesse em contribuir com o Colibri Code Functions! Este guia vai te ajudar a começar.
@@ -38,7 +37,6 @@ Antes de abrir um relatório de bug:
 
 Um bom relatório de bug deve conter:
 
-```markdown
 **Descrição**
 Descrição clara do problema
 
@@ -71,7 +69,7 @@ Cole aqui a mensagem completa de erro
 from colibricf.drone import Drone
 # ...
 ```
-```
+
 
 ### Sugerindo Funcionalidades
 
@@ -93,10 +91,11 @@ Por que é necessária? Que problema resolve?
 Como deve funcionar?
 
 **Exemplo de Uso**
+
 ```python
 # Como a feature seria usada
 drone.new_feature(param=value)
-```
+```python
 
 **Alternativas Consideradas**
 Outras formas de alcançar o mesmo objetivo

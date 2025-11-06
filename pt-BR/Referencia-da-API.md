@@ -1,4 +1,3 @@
-````markdown
 # Referência da API
 
 Referência completa da API para todos os módulos do Colibri Code Functions.
@@ -493,13 +492,6 @@ Image = np.ndarray                       # Imagem OpenCV
 - [Módulo Servo](Servo-Module) - Guia de controle de servos
 - [Task Framework](Task-Framework) - Criação de tarefas
 
-[← Voltar para Home](Home)
+[← Voltar para Inicio](Inicio)
 
-````
-# Referência da API (pt-BR)
-
-Referência completa das classes e métodos de Colibri Code Functions — versão traduzida (rascunho).
-
-> Tradução inicial automática — conferir assinaturas e exemplos.
-
-Veja a versão original: [API Reference (EN)](../API-Reference)
+Veja a versão original: [API Reference (EN)](API-Reference)
