@@ -1,4 +1,3 @@
-(The file `/home/bruno/www/Colibri_CF.wiki/_Sidebar.md` exists, but is empty)
 # Colibri Code Functions — Sidebar
 
 ## English
@@ -22,26 +21,26 @@
 
 ---
 
-## Português (pt-BR)
+## Português
 
 > Versão em português (rascunho). Clique para abrir a página traduzida.
+ 
+- [Início](Inicio)
+- [Primeiros Passos](Primeiros-Passos)
+- [Exemplos e Tutoriais](Exemplos-e-Tutoriais)
+- [Referência da API](Referencia-da-API)
 
-- [Início (pt-BR)](pt-BR/Home)
-- [Primeiros Passos](pt-BR/Getting-Started)
-- [Exemplos e Tutoriais](pt-BR/Examples-and-Tutorials)
-- [Referência da API](pt-BR/API-Reference)
+### Módulos
+- [Módulo Drone](Modulo-Drone)
+- [Módulo Câmera](Modulo-Camera)
+- [Módulo Servo](Modulo-Servo)
+- [Framework de Tarefas](Framework-Task)
 
-### Módulos (pt-BR)
-- [Módulo Drone](pt-BR/Drone-Module)
-- [Módulo Câmera](pt-BR/Camera-Module)
-- [Módulo Servo](pt-BR/Servo-Module)
-- [Framework de Tarefas](pt-BR/Task-Framework)
-
-### Avançado (pt-BR)
-- [Visão Computacional](pt-BR/Computer-Vision)
-- [Solução de Problemas](pt-BR/Troubleshooting)
-- [FAQ (pt-BR)](pt-BR/FAQ)
-- [Contribuindo](pt-BR/Contributing)
+### Avançado
+- [Visão Computacional](Visao-Computacional)
+- [Solução de Problemas](Solucao-de-Problemas)
+- [FAQ (pt-BR)](FAQ-ptbr)
+- [Contribuindo](Contribuindo)
 
 ---
 
